@@ -48,18 +48,18 @@
   "devDependencies": {
     "@angular/build": "^22.3.0",
     "@angular/cli": "^22.3.0",
-    "@angular/compiler-cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.2",
     "@eslint/js": "^10.0.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
     "angular-eslint": "22.8.0",
     "axe-core": "^4.14.1",
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "jsdom": "^31.0.0",
-    "prettier": "^3.8.1",
+    "prettier": "^3.10.2",
     "typescript": "~6.0.2",
-    "typescript-eslint": "8.74.0",
+    "typescript-eslint": "8.75.0",
     "vitest": "^5.0.0"
   }
 }
