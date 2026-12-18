@@ -17,7 +17,7 @@ jobs:
         with:
           ref: main
           persist-credentials: false
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: .nvmrc
           cache: npm
@@ -32,7 +32,7 @@ jobs:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: bash security/remediate.sh
       # The first setup-node read the old .nvmrc. A Node bump changed it, so the candidate is tested on the new one.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         if: steps.scan.outputs.candidate == 'true'
         with:
           node-version-file: .nvmrc
